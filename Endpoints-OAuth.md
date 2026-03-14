@@ -214,13 +214,3 @@ curl -X POST http://localhost:8000/api/auth/token/refresh/ \
 curl -X POST http://localhost:8000/api/auth/logout/ \
   -H "Authorization: Bearer <ACCESS_TOKEN>"
 ```
-
----
-
-## Checklist de Integración Frontend
-
-- Botón login redirige usando `login-url` o `login`.
-- Callback procesa tokens solo una vez (no recargar URL con `code`).
-- Guardar `access` y `refresh` en cliente (según estrategia de seguridad elegida).
-- Interceptor para refrescar access cuando haya `401` por expiración.
-- Logout borra tokens y limpia estado de sesión en UI.
